@@ -1,0 +1,26 @@
+{
+  "name": "polymarket-copy-trading",
+  "version": "1.0.0",
+  "description": "Polymarket 综合跟单平台 - 聪明钱跟踪 + 多策略组合 + 排行榜",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@polybased/sdk": "^0.9.0",
+    "better-sqlite3": "^9.0.0",
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "recharts": "^2.10.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "autoprefixer": "^10.4.27",
+    "typescript": "^5.0.0"
+  }
+}
